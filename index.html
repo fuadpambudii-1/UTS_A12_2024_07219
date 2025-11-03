@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>507Supply</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <!--Feather Icons-->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!--Navbar Section-->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">507<span>Supply</span>.</a>
+
+      <div class="navbar-nav">
+        <a href="#">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#product">Product</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="#" id="search-icon"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+    <!--End of Navbar Section-->
+
+    <!--Hero Section-->
+    <section class="hero" id="home">
+      <main class="content">
+        <h1>“From Stadium to Street, Born Casual, Built Different"</h1>
+        <h2>-507<span>Supply.</span></h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Soluta,
+          sunt?
+        </p>
+        <a href="#" class="cta">Our Collection</a>
+      </main>
+    </section>
+    <!--End of Hero Section-->
+
+    <!--About Section-->
+    <section id="about" class="about">
+      <h2><span>About</span> Us</h2>
+      <div class="about-content">
+        <div class="about-card">
+          <div class="about-icon">
+            <i data-feather="tag"></i>
+          </div>
+          <h3>Harga Terjangkau</h3>
+          <p>Dapatkan produk berkualitas dengan harga yang bersahabat untuk semua kalangan</p>
+        </div>
+        
+        <div class="about-card">
+          <div class="about-icon">
+            <i data-feather="check-circle"></i>
+          </div>
+          <h3>Produk Original</h3>
+          <p>Jaminan keaslian produk dengan sertifikat dan garansi resmi</p>
+        </div>
+        
+        <div class="about-card">
+          <div class="about-icon">
+            <i data-feather="shopping-bag"></i>
+          </div>
+          <h3>10.000+ Terjual</h3>
+          <p>Dipercaya oleh ribuan pelanggan di seluruh Indonesia</p>
+        </div>
+      </div>
+    </section>
+    <!--Product / Katalog Section-->
+    <section id="product" class="product-section">
+      <h2><span>Our Product</h2>
+
+      <div class="product-tools">
+        <div class="search-box">
+          <input id="product-search" type="search" placeholder="Cari produk, warna, atau kata kunci..." />
+        </div>
+        <div class="sort-box">
+          <label for="product-sort" class="sr-only">Sort</label>
+          <select id="product-sort">
+            <option value="default">Sort: Recommended</option>
+            <option value="price-asc">Price: Low &rarr; High</option>
+            <option value="price-desc">Price: High &rarr; Low</option>
+            <option value="name-asc">Name: A - Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card" data-name="Samba Classic" data-price="599000" data-price-text="Rp 599.000" data-desc="Ikon streetwear dengan sentuhan retro. Nyaman untuk sehari-hari." data-img="asset/images/samba.jpg" data-rating="4.5">
+          <div class="card-media">
+            <img src="asset/images/samba.jpg" alt="Samba" />
+            <div class="media-overlay">
+              <button class="wish" title="Wishlist" data-action="wish"><i data-feather="heart"></i></button>
+              <button class="quick" title="Quick view" data-action="detail"><i data-feather="eye"></i></button>
+            </div>
+            <span class="badge">New</span>
+          </div>
+          <div class="info">
+            <h3>Samba Classic</h3>
+            <div class="rating" data-rating="4.5"></div>
+            <p>Ikon streetwear dengan sentuhan retro. Nyaman untuk sehari-hari.</p>
+            <div class="meta">
+              <span class="price">Rp 599.000</span>
+              <a class="btn" href="#" data-action="detail">Detail</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="White Samba" data-price="649000" data-price-text="Rp 649.000" data-desc="Versi bersih dan minimalis. Mudah dipadupadankan untuk semua outfit." data-img="asset/images/white%20samba.jpg" data-rating="4.7">
+          <div class="card-media">
+            <img src="asset/images/white%20samba.jpg" alt="White Samba" />
+            <div class="media-overlay">
+              <button class="wish" title="Wishlist" data-action="wish"><i data-feather="heart"></i></button>
+              <button class="quick" title="Quick view" data-action="detail"><i data-feather="eye"></i></button>
+            </div>
+            <span class="badge badge-light">Popular</span>
+          </div>
+          <div class="info">
+            <h3>White Samba</h3>
+            <div class="rating" data-rating="4.7"></div>
+            <p>Versi bersih dan minimalis. Mudah dipadupadankan untuk semua outfit.</p>
+            <div class="meta">
+              <span class="price">Rp 649.000</span>
+              <a class="btn" href="#" data-action="detail">Detail</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="SPZL Series" data-price="899000" data-price-text="Rp 899.000" data-desc="Desain eksklusif dengan material premium untuk tampilan yang tajam." data-img="asset/images/spzl.jpg" data-rating="4.8">
+          <div class="card-media">
+            <img src="asset/images/spzl.jpg" alt="SPZL" />
+            <div class="media-overlay">
+              <button class="wish" title="Wishlist" data-action="wish"><i data-feather="heart"></i></button>
+              <button class="quick" title="Quick view" data-action="detail"><i data-feather="eye"></i></button>
+            </div>
+            <span class="badge">Premium</span>
+          </div>
+          <div class="info">
+            <h3>SPZL Series</h3>
+            <div class="rating" data-rating="4.8"></div>
+            <p>Desain eksklusif dengan material premium untuk tampilan yang tajam.</p>
+            <div class="meta">
+              <span class="price">Rp 899.000</span>
+              <a class="btn" href="#" data-action="detail">Detail</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Madrid Runner" data-price="749000" data-price-text="Rp 749.000" data-desc="Ringan dan responsif, cocok untuk aktivitas rumahan dan jalan santai." data-img="asset/images/madrid.jpg" data-rating="4.2">
+          <div class="card-media">
+            <img src="asset/images/madrid.jpg" alt="Madrid" />
+            <div class="media-overlay">
+              <button class="wish" title="Wishlist" data-action="wish"><i data-feather="heart"></i></button>
+              <button class="quick" title="Quick view" data-action="detail"><i data-feather="eye"></i></button>
+            </div>
+          </div>
+          <div class="info">
+            <h3>Madrid Runner</h3>
+            <div class="rating" data-rating="4.2"></div>
+            <p>Ringan dan responsif, cocok untuk aktivitas rumahan dan jalan santai.</p>
+            <div class="meta">
+              <span class="price">Rp 749.000</span>
+              <a class="btn" href="#" data-action="detail">Detail</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Bali Casual" data-price="529000" data-price-text="Rp 529.000" data-desc="Warna-warni yang cerah dengan bahan yang mudah dirawat." data-img="asset/images/bali.jpg" data-rating="4.0">
+          <div class="card-media">
+            <img src="asset/images/bali.jpg" alt="Bali" />
+            <div class="media-overlay">
+              <button class="wish" title="Wishlist" data-action="wish"><i data-feather="heart"></i></button>
+              <button class="quick" title="Quick view" data-action="detail"><i data-feather="eye"></i></button>
+            </div>
+            <span class="badge badge-sale">Sale</span>
+          </div>
+          <div class="info">
+            <h3>Bali Casual</h3>
+            <div class="rating" data-rating="4.0"></div>
+            <p>Warna-warni yang cerah dengan bahan yang mudah dirawat.</p>
+            <div class="meta">
+              <span class="price">Rp 529.000</span>
+              <a class="btn" href="#" data-action="detail">Detail</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Blackburn" data-price="679000" data-price-text="Rp 679.000" data-desc="Model monokrom elegan untuk tampilan urban dan formal-casual." data-img="asset/images/blackburn.jpg" data-rating="4.3">
+          <div class="card-media">
+            <img src="asset/images/blackburn.jpg" alt="Blackburn" />
+            <div class="media-overlay">
+              <button class="wish" title="Wishlist" data-action="wish"><i data-feather="heart"></i></button>
+              <button class="quick" title="Quick view" data-action="detail"><i data-feather="eye"></i></button>
+            </div>
+          </div>
+          <div class="info">
+            <h3>Blackburn</h3>
+            <div class="rating" data-rating="4.3"></div>
+            <p>Model monokrom elegan untuk tampilan urban dan formal-casual.</p>
+            <div class="meta">
+              <span class="price">Rp 679.000</span>
+              <a class="btn" href="#" data-action="detail">Detail</a>
+            </div>
+          </div>
+        </article>
+        
+        <!-- Additional products -->
+        <article class="product-card" data-name="Amsterdam Low" data-price="559000" data-price-text="Rp 559.000" data-desc="Siluet rendah dengan tekstur kulit sintetis, nyaman dan stylish." data-img="asset/images/amsterdam.jpg" data-rating="4.1">
+          <div class="card-media">
+            <img src="asset/images/amsterdam.jpg" alt="Amsterdam" />
+            <div class="media-overlay">
+              <button class="wish" title="Wishlist" data-action="wish"><i data-feather="heart"></i></button>
+              <button class="quick" title="Quick view" data-action="detail"><i data-feather="eye"></i></button>
+            </div>
+            <span class="badge">New</span>
+          </div>
+          <div class="info">
+            <h3>Amsterdam Low</h3>
+            <div class="rating" data-rating="4.1"></div>
+            <p>Siluet rendah dengan tekstur kulit sintetis, nyaman dan stylish.</p>
+            <div class="meta">
+              <span class="price">Rp 559.000</span>
+              <a class="btn" href="#" data-action="detail">Detail</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Birmingham High" data-price="729000" data-price-text="Rp 729.000" data-desc="Boot-style yang kokoh untuk tampilan maskulin dan perlindungan ekstra." data-img="asset/images/birmingham.jpg" data-rating="4.4">
+          <div class="card-media">
+            <img src="asset/images/birmingham.jpg" alt="Birmingham" />
+            <div class="media-overlay">
+              <button class="wish" title="Wishlist" data-action="wish"><i data-feather="heart"></i></button>
+              <button class="quick" title="Quick view" data-action="detail"><i data-feather="eye"></i></button>
+            </div>
+          </div>
+          <div class="info">
+            <h3>Birmingham High</h3>
+            <div class="rating" data-rating="4.4"></div>
+            <p>Boot-style yang kokoh untuk tampilan maskulin dan perlindungan ekstra.</p>
+            <div class="meta">
+              <span class="price">Rp 729.000</span>
+              <a class="btn" href="#" data-action="detail">Detail</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- New uploaded products -->
+        <article class="product-card" data-name="Dublin" data-price="639000" data-price-text="Rp 639.000" data-desc="Casual low-top dengan tekstur suede, nyaman dan fleksibel untuk jalan sehari-hari." data-img="asset/images/dublin.jpg" data-rating="4.2">
+          <div class="card-media">
+            <img src="asset/images/dublin.jpg" alt="Dublin" />
+            <div class="media-overlay">
+              <button class="wish" title="Wishlist" data-action="wish"><i data-feather="heart"></i></button>
+              <button class="quick" title="Quick view" data-action="detail"><i data-feather="eye"></i></button>
+            </div>
+            <span class="badge">New</span>
+          </div>
+          <div class="info">
+            <h3>Dublin</h3>
+            <div class="rating" data-rating="4.2"></div>
+            <p>Casual low-top dengan tekstur suede, nyaman dan fleksibel untuk jalan sehari-hari.</p>
+            <div class="meta">
+              <span class="price">Rp 639.000</span>
+              <a class="btn" href="#" data-action="detail">Detail</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Stockholm" data-price="689000" data-price-text="Rp 689.000" data-desc="Sneaker modern dengan sol empuk, cocok untuk aktivitas urban sepanjang hari." data-img="asset/images/stockholm.jpg" data-rating="4.5">
+          <div class="card-media">
+            <img src="asset/images/stockholm.jpg" alt="Stockholm" />
+            <div class="media-overlay">
+              <button class="wish" title="Wishlist" data-action="wish"><i data-feather="heart"></i></button>
+              <button class="quick" title="Quick view" data-action="detail"><i data-feather="eye"></i></button>
+            </div>
+          </div>
+          <div class="info">
+            <h3>Stockholm</h3>
+            <div class="rating" data-rating="4.5"></div>
+            <p>Sneaker modern dengan sol empuk, cocok untuk aktivitas urban sepanjang hari.</p>
+            <div class="meta">
+              <span class="price">Rp 689.000</span>
+              <a class="btn" href="#" data-action="detail">Detail</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Product Detail Modal -->
+    <div id="product-modal" class="modal" aria-hidden="true">
+      <div class="modal-inner" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" aria-label="Tutup">&times;</button>
+        <div class="modal-body">
+          <img src="" alt="" class="modal-img" />
+          <div class="modal-info">
+            <h3 id="modal-title">Product Title</h3>
+            <p class="modal-price">Rp 0</p>
+            <p class="modal-desc">Deskripsi singkat produk akan muncul di sini.</p>
+            <div class="modal-actions">
+              <a href="#" class="btn modal-buy">Beli Sekarang</a>
+              <a href="#product" class="btn modal-close-secondary">Tutup</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <h2><span>Contact</span>Us</h2>
+      <p class="contact-note">Butuh bantuan atau ingin memesan langsung? Hubungi kami via email atau WhatsApp.</p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h4>Email</h4>
+          <p>hello@507supply.id</p>
+        </div>
+        <div class="contact-card">
+          <h4>WhatsApp</h4>
+          <p>+62 812-3456-7890</p>
+        </div>
+      </div>
+    </section>
+    <!--Feather Icons-->
+    <script>
+      feather.replace();
+    </script>
+    <!--Javascript-->
+    <script src="js/script.js"></script>
+  </body>
+</html>
